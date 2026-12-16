@@ -1,0 +1,34 @@
+NEXIAN SCRIPT — VERSION 1.002 TEST TEXT
+
+Signature words
+Nexian Script • Astral • Aster • As stars rise
+
+Lowercase
+abcdefghijklmnopqrstuvwxyz
+
+Uppercase
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+Numbers
+0123456789  2026  12/15/2026
+
+Punctuation
+!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+
+Additional symbols
+¢£¥°±×÷–—‘’“”•…€−≠≤≥
+
+Zodiac
+♈ ♉ ♊ ♋ ♌ ♍ ♎ ♏ ♐ ♑ ♒ ♓
+
+Contextual alternate
+Astral Aster Ash As | Rose stars rise | AS astral
+
+All-capital boundaries
+NEXIAN SCRIPT / ASTRAL / ZODIAC / BB DD FF WY
+
+Punctuation in context
+“Celestial,” she whispered. (Moon & Star) — £25.00!
+
+Sample phrase
+As stars rise, the moon glows. The universe awakens.
