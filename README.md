@@ -25,6 +25,8 @@ Uninstall any older Nexian Script version, install the TTF, and restart the appl
 
 Verified in Windows and Microsoft Word: all uppercase and lowercase letters, decimal digits, twelve zodiac signs, connected sample words, ordinary sentence spacing, comma and period, and no missing-character blocks at paragraph ends. Complete original character coverage, kerning and contextual shaping were checked automatically. Additional punctuation and alternate behavior in other applications have not been independently visually tested. The OTF build is not included because it did not pass the Word rendering test.
 
+Designed and developed an original, installable typeface using FontForge and AI-assisted engineering. Implemented custom vector glyphs, optical spacing, 549 kerning pairs, contextual OpenType substitutions, Unicode character mapping, and TrueType generation. Conducted iterative debugging, font validation, and Windows and Microsoft Word compatibility testing.
+
 ## Attribution and licensing
 
 Designer: Karina Limon  
